@@ -1,0 +1,100 @@
+/* ADD YOUR CUSTOM CSS TO THIS FILE BELOW */
+body, html {
+  height: 100%;
+  font-family: Helvetica, sans-serif; 
+}
+
+.bg-custom-dark
+{background-color: #141414}
+.bg-custom-lessdark
+{background-color: rgba(16, 16, 16, 0.96)}
+
+.parallax {
+  /* The image used */
+  background-image: url("images/space-bg.png");
+
+  /* Full height */
+  height: 100%;
+
+  /* Create the parallax scrolling effect */
+  background-attachment: fixed;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.floating-image {
+      animation: float 3s ease-in-out infinite;
+    }
+
+ @keyframes float {
+      0% {
+        transform: translateY(0); /* Starting position */
+      }
+      50% {
+        transform: translateY(-20px); /* Moves up 20px */
+      }
+      100% {
+        transform: translateY(0); /* Returns to original position */
+      }
+    }
+
+/* Floating Image CSS derrived from Google AI Overview */
+
+.hero-text {
+  padding-top: 190px;
+  font-family: Helvetica, sans-serif; font-size: 5em; font-weight: bold;
+      animation: float 10s ease-in-out infinite;
+    }
+
+@keyframes float {
+      0% {
+        transform: translateY(0); /* Starting position */
+      }
+      50% {
+        transform: translateY(-20px); /* Moves up 20px */
+      }
+      100% {
+        transform: translateY(0); /* Returns to original position */
+      }
+    }
+
+/* Floating Image CSS derrived from Google AI Overview */
+
+#header
+{background-image: url(images/space-bg.png);
+    margin-top: 150px
+}
+
+.hero-color {background: -webkit-linear-gradient(#3392ff, #33eeff);  
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/*I can't recall the exact source of the above code, though I figured it is a good idea to point out that while my coding program, Phoenix Code, points out line 70 as being incorrect, highlighting the 
+ * background-clip phrase as the issue. A quick search claims that this is because some browsers might not have compatibility with it, but from my research this is strictly older/outdated browsers. */
+
+h1 
+{font-size: 3em; font-weight: bold;}
+
+h2 
+{font-size: 2em; font-weight: bold;}
+
+h3
+{font-weight: bold;}
+
+.bodytext
+{font-size: 1.2em}
+
+#overview, #characteristics, #discovery, #spaceflight, #learn-more
+{padding-top: 45px; 
+  padding-bottom: 45px; 
+  color: white;
+}
+
+#footer
+{padding-top: 25px; 
+  padding-bottom: 25px; 
+  color: white
+}
